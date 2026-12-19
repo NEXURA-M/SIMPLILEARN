@@ -1,5 +1,5 @@
 {
-  "USER123": "PENDING",
-  "MUHAMMAD TAQI": "VERIFIED",
-  "TAQI@1122": "PENDING"
+  "MUHAMMAD TAQI": { "status": "VERIFIED", "course": "ai-automation" },
+  "ALI KHAN":      { "status": "VERIFIED", "course": "python" },
+  "SARA AHMED":    { "status": "VERIFIED", "course": "web" }
 }
