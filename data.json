@@ -1,5 +1,6 @@
 {
   "MUHAMMAD TAQI": { "status": "VERIFIED", "course": "ai-automation" },
   "ALI KHAN":      { "status": "VERIFIED", "course": "python" },
+  "SAITH REHMAN ALI":      { "status": "VERIFIED", "course": "android" },
   "SARA AHMED":    { "status": "VERIFIED", "course": "web" }
 }
